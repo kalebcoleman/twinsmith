@@ -198,6 +198,7 @@ checks CI runs:
 
 ```bash
 python3 scripts/check_docs.py
+python3 scripts/check_names.py --enforce
 python3 scripts/check_assets.py
 python3 scripts/check_portable_paths.py
 python3 scripts/gen_host_catalog.py --check
