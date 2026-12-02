@@ -8,7 +8,7 @@ This document records the provenance, upstream source repositories, fork locatio
 
 | Component | Origin | License status | State here |
 |---|---|---|---|
-| **`exts/workcell`** | Fork of `https://github.com/inbarajaldrin/isaac-sim-mcp` at `27f6100` (`https://github.com/kalebcoleman/isaac-sim-mcp`) | MIT (`docs/provenance/isaac-sim-mcp-LICENSE`) | Developed further here; the extension is now one module per area under `exts/workcell/workcell/`. |
+| **`exts/workcell`** | Fork of `https://github.com/inbarajaldrin/isaac-sim-mcp` at `27f6100` (through an intermediate fork, `kalebcoleman/isaac-sim-mcp`, that is no longer on GitHub) | MIT (`docs/provenance/isaac-sim-mcp-LICENSE`) | Developed further here; the extension is now one module per area under `exts/workcell/workcell/`. |
 | **`exts/twinsmith.bridge`**, the bridge client and server core in **`mcp/`** | First built on `https://github.com/inbarajaldrin/omni-kit-mcp` at `9d0366b`, used with its author's permission | Upstream has no LICENSE file | **Rewritten in this repository.** The bridge, its protocol, client, the Kit registration script, the templates and their documentation and tests are this project's own implementation under the repository's MIT license. |
 
 > [!NOTE]
